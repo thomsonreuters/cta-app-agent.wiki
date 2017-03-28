@@ -2,8 +2,11 @@
 [Readme](https://git.sami.int.thomsonreuters.com/compass/cta-app-agent/blob/master/README.md) | [Rest API](restapi) | [DataModel](datamodel) | [DataContract](datacontract) | [Document](document) | [Sequence Diagrams](sequencdiagram)
 
 ## Sequence Diagram
-*  [Read execution](#read-execution)
-* []
+* [Read execution](#read-execution)
+* [Run execution](#run-execution)
+* [Cancel for in case of reading execution](#cancel-for-in-case-of-reading-execution)
+* [Cancel for in case of running execution](#cancel-for-in-case-of-running-execution)
+* [Cancel for internally execution queue](#cancel-for-internally-execution-queue)
 
 
 ### Read execution
